@@ -1,6 +1,6 @@
-Ultima ejecucion: 2026-12-19 18:39 UTC | Ejecuciones totales: 119
+Ultima ejecucion: 2026-12-19 21:41 UTC | Ejecuciones totales: 120
 Balance libre: 0.19 EUR | En posiciones abiertas: 0.00 EUR
-Tokens analizados: {'FAIL': 681, 'PASS': 97}
+Tokens analizados: {'FAIL': 681, 'PASS': 98}
 Operaciones cerradas: 24 | Ganadoras: 5 (21%)
 PnL total: -9.09 EUR | PnL medio: -0.38 EUR
   stop_loss: 14 ops, -9.41 EUR
