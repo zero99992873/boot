@@ -1,17 +1,17 @@
-Ultima ejecucion: 2026-12-30 00:41 UTC | Ejecuciones totales: 163
+Ultima ejecucion: 2026-12-30 07:20 UTC | Ejecuciones totales: 164
 Balance libre: 0.19 EUR | En posiciones abiertas: 0.00 EUR
-Tokens analizados: {'FAIL': 954, 'PASS': 137}
+Tokens analizados: {'FAIL': 972, 'PASS': 138}
 Operaciones cerradas: 24 | Ganadoras: 5 (21%)
 PnL total: -9.09 EUR | PnL medio: -0.38 EUR
   stop_loss: 14 ops, -9.41 EUR
   tiempo_maximo: 10 ops, +0.32 EUR
 
 Motivos de rechazo mas frecuentes:
-   752  liquidez baja
-   332  edad fuera de rango
-   242  poca actividad
-   209  riesgos graves RugCheck: Low Liquidity
-   124  un holder supera el limite individual
-   116  top10 concentrado
+   768  liquidez baja
+   334  edad fuera de rango
+   249  poca actividad
+   214  riesgos graves RugCheck: Low Liquidity
+   127  un holder supera el limite individual
+   119  top10 concentrado
     93  RugCheck no disponible
     49  riesgos graves RugCheck: Creator history of rugged tokens
